@@ -1,6 +1,6 @@
 # Functionality, MVP & Implementation Timeline
 
-2048 is a single player sliding block game. The objective of the game is to slide numbered blocks on grid and combine them till the reach the number 2048. 
+This game is is a single player sliding block game inspired by the game ["2048"](https://play2048.co/) and the song ["There was an old lady.."](http://www.wordsforlife.org.uk/songs/there-was-old-lady). The objective of the game is to slide blocks on grid and combine them till they form an old lady. The blocks start out as flies, then spiders, bird, cat, dog, and so on, until it becomes a lady.
 
 **1. Hosting on Heroku (11/27/2019)**
 
