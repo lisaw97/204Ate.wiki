@@ -3,8 +3,7 @@ Welcome to the 2048 wiki!
 # 2048 Game Design Documents
 [Live Demo](https://rh-robinhood-clone.herokuapp.com/)
 
-* [MVP List](https://github.com/lisaw97/2048/wiki/MVP-List)
-* [Schema](https://github.com/lisaw97/robinhood-fsp-clone/wiki/Schema)
-* [Sample State](https://github.com/lisaw97/robinhood-fsp-clone/wiki/Sample-State)
-* [Frontend Routes & Components](https://github.com/lisaw97/robinhood-fsp-clone/wiki/Frontend-Routes)
-* [Backend Routes](https://github.com/lisaw97/robinhood-fsp-clone/wiki/Backend-Routes)
+* [Functionality & MVP](https://github.com/lisaw97/2048/wiki/MVP-List)
+* [Wireframes](https://github.com/lisaw97/robinhood-fsp-clone/wiki/Sample-State)
+* [Architecture and Technologies](https://github.com/lisaw97/2048/wiki/Technologies)
+* [Implementation Timeline](https://github.com/lisaw97/robinhood-fsp-clone/wiki/Frontend-Routes)
