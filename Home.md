@@ -1,6 +1,6 @@
 Welcome to the 2048 wiki!
 
-# 2048 Game Design Documents
+# Old Lady Game Design Documents
 [Live Demo](https://rh-robinhood-clone.herokuapp.com/)
 
 * [Functionality, MVP & Implementation Timeline](https://github.com/lisaw97/2048/wiki/MVP-List)
