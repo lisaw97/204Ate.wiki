@@ -1,4 +1,4 @@
-# MVP List
+# Functionality, MVP & Implementation Timeline
 
 2048 is a single player sliding block game. The objective of the game is to slide numbered blocks on grid and combine them till the reach the number 2048. 
 
