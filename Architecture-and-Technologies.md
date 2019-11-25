@@ -1,4 +1,4 @@
-# Technologies
+# Architecture and Technologies
 
 **HTML, CSS, Javascript, CanvasJS**
 
