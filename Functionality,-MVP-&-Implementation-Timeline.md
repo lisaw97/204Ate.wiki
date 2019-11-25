@@ -10,7 +10,9 @@ This game is is a single player sliding block game inspired by the game ["2048"]
 * Game is lost if all slots on the grid are filled
 * Game is won when one block becomes a lady
 
-**3. Keyboard functionality (11/27/2019, 1 day)**
+**3. Keyboard functionality and music (11/27/2019, 1 day)**
 * All blocks move in the direction the player picks on the keyboard
+* "The was an old lady.." song is played in the background
+* Background music can be muted
 
 **7. A production README (NB: check out the sample production README) (11/27/2019, 0.5 days)**
