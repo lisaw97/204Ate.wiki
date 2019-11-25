@@ -8,7 +8,7 @@ This game is is a single player sliding block game inspired by the game ["2048"]
 * Game is displayed on a grid
 * When 2 identical blocks collide, they are combined
 * Game is lost if all slots on the grid are filled
-* Game is won when one block reaches the number 2048
+* Game is won when one block becomes a lady
 
 **3. Keyboard functionality (11/27/2019, 1 day)**
 * All blocks move in the direction the player picks on the keyboard
