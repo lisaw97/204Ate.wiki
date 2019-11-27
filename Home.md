@@ -5,4 +5,4 @@ Welcome to the 2048 wiki!
 
 * [Functionality, MVP & Implementation Timeline](https://github.com/lisaw97/2048/wiki/Functionality,-MVP-&-Implementation-Timeline)
 * [Wireframe](https://github.com/lisaw97/2048/wiki/Wireframe)
-* [Architecture and Technologies](https://github.com/lisaw97/2048/wiki/Technologies)
+* [Architecture and Technologies](https://github.com/lisaw97/2048/wiki/Architecture-and-Technologies)
